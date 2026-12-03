@@ -1,0 +1,90 @@
+{
+	"Q": {
+		"app": "Panel",
+		"appInfo": {
+			"version": "0.1",
+			"compatible": "0.1",
+			"requires": {
+				"Q": "1.0",
+				"Users": "1.0.4",
+				"Streams": "1.0.5"
+			},
+			"recognizes": {
+				"Q": "1.0",
+				"Users": "1.0.4",
+				"Streams": "1.0.5"
+			},
+			"connections": []
+		},
+		"plugins": ["Users", "Streams"],
+		"handlersBeforeEvent": {
+			"Q/responseExtras": ["Panel/before/Q_responseExtras"]
+		},
+		"handlersAfterEvent": {
+			"Q/configure": ["Panel/after/Q_configure"]
+		},
+		"routes": {
+			"signers/:action": {"module": "Panel", "action": "signers"},
+			"credentials/:action": {"module": "Panel", "action": "credentials"},
+			"protocols/:action": {"module": "Panel", "action": "protocols"},
+			"allowlist/:action": {"module": "Panel", "action": "allowlist"},
+			"containers/:action": {"module": "Panel", "action": "containers"},
+			"store/:action": {"module": "Panel", "action": "store"},
+			"safenet/:action": {"module": "Panel", "action": "safenet"},
+			"workflows/:action": {"module": "Panel", "action": "workflows"},
+			"tools/:action": {"module": "Panel", "action": "tools"},
+			"log/:action": {"module": "Panel", "action": "log"},
+			":action": {"module": "Panel", "": "Panel/moduleCanHandle"},
+			"": {"module": "Panel", "action": "overview"}
+		},
+		"response": {
+			"slotNames": ["dashboard", "content", "title", "notices"],
+			"ajax": [],
+			"layout": {
+				"desktop": "Panel/layout/desktop.php",
+				"tablet": "Panel/layout/desktop.php",
+				"mobile": "Panel/layout/mobile.php",
+				"sidebar": true
+			}
+		},
+		"exception": {
+			"showTrace": false,
+			"showFileAndLine": false
+		},
+		"web": {
+			"languages": {"en": 1}
+		},
+		"text": {
+			"useLocale": false,
+			"Panel": {
+				"content": {
+					"*": ["Panel/content"]
+				}
+			}
+		}
+	},
+	"Users": {
+		"login": {
+			"identifierType": "email"
+		},
+		"onInsert": {
+			"roles": {
+				"Panel/owners": ["Owners", "labels/Panel/owners"],
+				"Panel/signers": ["Signers", "labels/Panel/signers"],
+				"Panel/developers": ["Developers", "labels/Panel/developers"],
+				"Panel/auditors": ["Auditors", "labels/Panel/auditors"]
+			}
+		},
+		"canManageLabels": {
+			"Panel/owners": ["Panel/owners", "Panel/signers", "Panel/developers", "Panel/auditors"],
+			"Panel/signers": [],
+			"Panel/developers": [],
+			"Panel/auditors": []
+		}
+	},
+	"Streams": {
+		"notifications": {
+			"onlyIfAllClientsOffline": false
+		}
+	}
+}

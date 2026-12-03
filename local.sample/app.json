@@ -1,0 +1,40 @@
+{
+	"Q": {
+		"web": {
+			"appRootUrl": "https://panel.safebox.local",
+			"controllerSuffix": ""
+		},
+		"internal": {
+			"secret": "TODO: CHANGE TO SOME RANDOM STRING"
+		},
+		"cache": {
+			"duration": 600
+		}
+	},
+	"Db": {
+		"connections": {
+			"*": {
+				"dsn": "sqlite:/var/lib/safebox/console/panel.db",
+				"prefix": "",
+				"driver_options": {
+					"3": 2
+				}
+			},
+			"Users": { "prefix": "users_" },
+			"Streams": { "prefix": "streams_" }
+		}
+	},
+	"Users": {
+		"community": {
+			"id": "Panel",
+			"name": "Safebox Panel"
+		},
+		"email": {
+			"from": ["panel@safebox.local", "Safebox Panel"]
+		}
+	},
+	"Panel": {
+		"systemSocket": "/run/safebox/console/{{orgId}}.sock",
+		"orgId": "TODO: SET TO THIS ORG'S ID"
+	}
+}

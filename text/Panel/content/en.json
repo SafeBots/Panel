@@ -1,0 +1,125 @@
+{
+	"overview": {
+		"Title": "Overview",
+		"Health": "System Health",
+		"PendingProposals": "Pending Proposals",
+		"ActiveProtocols": "Active Protocols",
+		"SafebuxBalance": "Safebux Balance"
+	},
+	"signers": {
+		"Title": "Signers",
+		"Name": "Name",
+		"Role": "Role",
+		"KeyFingerprint": "Key Fingerprint",
+		"LastActive": "Last Active",
+		"AddSigner": "Add Signer",
+		"PendingProposals": "Pending Proposals",
+		"Approve": "Approve",
+		"Reject": "Reject"
+	},
+	"credentials": {
+		"Title": "Credentials",
+		"Name": "Name",
+		"Service": "Service",
+		"BearerToken": "Bearer Token",
+		"Policy": "Policy",
+		"Usage": "Usage",
+		"RegisterCredential": "Register Credential",
+		"GenerateBearer": "Generate Bearer Token",
+		"Value": "Value (will be encrypted immediately)",
+		"AllowedActions": "Allowed Actions",
+		"RateLimit": "Rate Limit (per hour)"
+	},
+	"protocols": {
+		"Title": "Protocols",
+		"Name": "Name",
+		"Capabilities": "Capabilities",
+		"LastExecuted": "Last Executed",
+		"Status": "Status",
+		"Register": "Register Protocol",
+		"Definition": "Definition (JSON)",
+		"ExecutionHistory": "Execution History"
+	},
+	"allowlist": {
+		"Title": "Allowlist",
+		"Domain": "Domain",
+		"AddedBy": "Added By",
+		"AddedAt": "Added At",
+		"ProposeDomain": "Propose Domain",
+		"Action": "Action",
+		"Add": "Add",
+		"Remove": "Remove"
+	},
+	"containers": {
+		"Title": "Containers",
+		"Name": "Name",
+		"App": "App",
+		"Domains": "Domains",
+		"Status": "Status",
+		"Resources": "CPU / Mem",
+		"Uptime": "Uptime",
+		"Create": "Create Container",
+		"Start": "Start",
+		"Stop": "Stop",
+		"Restart": "Restart"
+	},
+	"store": {
+		"Title": "Store",
+		"Models": "Models",
+		"Volumes": "Content Volumes",
+		"Download": "Download from Safecloud",
+		"ModelName": "Model",
+		"Size": "Size",
+		"Quantization": "Quantization",
+		"WeightsHash": "Weights Hash",
+		"Attestation": "Attestation",
+		"Inferences": "Inferences",
+		"VolumeName": "Volume Name",
+		"Quota": "Quota",
+		"Snapshots": "Snapshots",
+		"MountedIn": "Mounted In",
+		"Snapshot": "Snapshot",
+		"CreateVolume": "Create Volume"
+	},
+	"safenet": {
+		"Title": "Safenet",
+		"AdvertisedCapabilities": "Advertised Capabilities",
+		"SafebuxBalance": "Safebux Balance",
+		"PublishedPackages": "Published Packages",
+		"OcpWellKnown": "OCP .well-known"
+	},
+	"workflows": {
+		"Title": "Workflows",
+		"Registered": "Registered Workflows",
+		"Active": "Active Workloads",
+		"WorkflowName": "Workflow",
+		"Steps": "Steps",
+		"Approved": "Approved",
+		"LastRun": "Last Run",
+		"WorkloadId": "Workload",
+		"Status": "Status",
+		"RequestedBy": "Requested By",
+		"Started": "Started"
+	},
+	"tools": {
+		"Title": "Tools & Capabilities",
+		"RegisteredTools": "Registered Tools",
+		"Capabilities": "Capabilities",
+		"RecentInvocations": "Recent Invocations",
+		"ToolName": "Tool",
+		"CodeHash": "Code Hash",
+		"Approvals": "Approvals",
+		"Rejections": "Rejections",
+		"Provider": "Provider",
+		"Type": "Type"
+	},
+	"log": {
+		"Title": "Governance Log",
+		"Timestamp": "Timestamp",
+		"Action": "Action",
+		"Actor": "Actor",
+		"Details": "Details",
+		"Newer": "← Newer",
+		"Older": "Older →"
+	}
+}
